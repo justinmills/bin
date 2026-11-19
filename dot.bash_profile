@@ -133,6 +133,10 @@ if [ "$IS_INTERACTIVE" = true ] ; then
     alias tfp='terraform plan'
     alias tfa='terraform apply'
     alias tf-reset='rm -rf .terraform && rm -rf .terraform.lock.hcl && terraform init'
+    alias tff='terraform fmt -recursive'
+
+    # Opencode ones - force run in dev AWS profile - for some reason my config doesn't always work to set it properly
+    alias opencode='env AWS_PROFILE=dev opencode'
 fi
 
 # ------------------------------------------------------------------------------

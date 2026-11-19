@@ -16,5 +16,6 @@ open "/Applications/Slack.app" &
 # open "/Applications/Kiwi for Gmail Lite.app" &
 # open "/System/Applications/Utilities/Activity Monitor.app" &
 # open "/Applications/Parallels Desktop.app" &
-open "/Applications/Visual Studio Code.app" &
+# open "/Applications/Visual Studio Code.app" &
 # open "/Applications/OpenVPN Connect/OpenVPN Connect.app"
+open "/Applications/DBeaver.app" &
