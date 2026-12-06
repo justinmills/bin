@@ -8,12 +8,10 @@ echo ""
 
 for dir in ./*/; do
   [ -d "$dir" ] || continue
+  [ -d "$dir/.git" ] || continue
+
   repo_name="${dir#./}"
   repo_name="${repo_name%/}"
-
-  if ! git -C "$dir" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
-    continue
-  fi
 
   status_output="$(git -C "$dir" status --porcelain 2>/dev/null)"
   if [ -n "$status_output" ]; then
