@@ -5,7 +5,7 @@
 ~/bin/mymacs.sh main &
 
 open "/Applications/Hammerspoon.app" &
-open "/Applications/Alfred 5.app" &
+open "/Applications/Alfred 6.app" &
 open "/Applications/Google Chrome.app" &
 # open "/Applications/Calendar.app" &
 open "/Applications/iTerm.app" &
