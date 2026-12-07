@@ -13,7 +13,9 @@
 # diff it against this one.
 
 # My usual list
+brew "bash"
 brew "bash-completion2"
+brew "coreutils"
 brew "direnv"
 brew "dos2unix"
 brew "git"
@@ -70,7 +72,7 @@ brew "sqlite"
 #brew "mongosh"
 #brew "mysql"
 #brew "mysql-client"
-brew "postgresql@15"  # Mostly for psql command line
+brew "postgresql@17"  # Mostly for psql command line
 #brew "unixodbc"
 #tap "microsoft/mssql-release"
 #brew "microsoft/mssql-release/msodbcsql17"
@@ -96,3 +98,14 @@ cask "1password-cli"
 
 # For viewing markdown files
 cask "qlmarkdown"
+
+# Diff util?
+brew "difftastic"
+
+# ??
+brew "pandoc"
+
+# AI stuff
+tap "anomalyco/tap"
+brew "anomalyco/tap/opencode-v2"
+cask "claude-code"
