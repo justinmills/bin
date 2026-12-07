@@ -33,7 +33,7 @@ brew "oath-toolkit"
 # To manage bluetooth "things"
 brew "blueutil"
 # To scan qr codes to get otp secrets
-brew "zbar"
+# brew "zbar"
 
 # These prefer install via pkg but this gets around the admin requirements for that?
 brew "awscli"
