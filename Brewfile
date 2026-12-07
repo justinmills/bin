@@ -14,7 +14,7 @@
 
 # My usual list
 brew "bash"
-brew "bash-completion2"
+brew "bash-completion@2"
 brew "coreutils"
 brew "direnv"
 brew "dos2unix"
@@ -30,7 +30,6 @@ brew "wget"
 brew "telnet"
 # For cli MFA support
 brew "oath-toolkit"
-brew "wget"
 # To manage bluetooth "things"
 brew "blueutil"
 # To scan qr codes to get otp secrets
