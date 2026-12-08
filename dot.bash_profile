@@ -176,6 +176,8 @@ add-to-path "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 add-to-path ~/.local/bin
 # This is where asdf puts things
 add-to-path ~/.asdf/shims
+# Docker
+add-to-path ~/.docker/bin
 
 # Elastic Beanstalk CLI
 # (https://github.com/aws/aws-elastic-beanstalk-cli-setup)
