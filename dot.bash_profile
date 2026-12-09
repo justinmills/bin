@@ -225,6 +225,10 @@ if [ "$IS_INTERACTIVE" = true ] ; then
         eval "$(saml2aws --completion-script-bash)"
     fi
 
+    # Rex terminal
+    if [ "$TERM_PROGRAM" = rex ] && command -v rex 1>/dev/null 2>&1 ; then
+        eval "$(rex completion bash)"
+    fi
 fi  # interactive? install completions
 
 
