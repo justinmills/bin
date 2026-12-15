@@ -228,6 +228,8 @@ if [ "$IS_INTERACTIVE" = true ] ; then
     # Rex terminal
     if [ "$TERM_PROGRAM" = rex ] && command -v rex 1>/dev/null 2>&1 ; then
         eval "$(rex completion bash)"
+        # Let's also default notifications to osc777 for rex terminal, since it supports it and it's better than the default (which doesn't seem to send any notifications)
+        export OPENTUI_NOTIFICATION_PROTOCOL=osc777
     fi
 fi  # interactive? install completions
 
